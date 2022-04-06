@@ -5,3 +5,9 @@
 ## RoleContext
 
 ## StorageAdapter
+
+# Errors
+
+## GenericPermissionManagerError
+
+## CriticalPermissionManagerError

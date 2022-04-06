@@ -1,1 +1,7 @@
-Welcome to the PurpleBerry wiki!
+# Introduction
+
+# Installation
+
+# Examples
+
+# Contribute
